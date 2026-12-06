@@ -43,5 +43,5 @@ let package = Package(
 )
 
 package.dependencies += [
-    .package(url: "https://github.com/ivnmelendez/FFmpegKit.git", exact: "6.1.6"),
+    .package(url: "https://github.com/ivnmelendez/FFmpegKit.git", exact: "6.1.7"),
 ]
